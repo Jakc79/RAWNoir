@@ -25,7 +25,6 @@ RawNoir is a RAW developer for black-and-white photography. Open your RAW files,
 
 - **Free, complete and watermark-free** until **June 12, 2027**.
 - After that date, export and printing are disabled. Your adjustments (`.RAWN` files) are kept and will open in the next version.
-- If a paid version is released, testers who sent useful feedback will receive [OFFER TO BE DEFINED].
 
 ### Requirements
 
@@ -52,6 +51,12 @@ Each release lists the SHA-256 checksum of the `.dmg`, so you can check your dow
 ```sh
 shasum -a 256 ~/Downloads/RawNoir-*.dmg
 ```
+
+### Optional: Adobe lens profiles
+
+To use Adobe lens correction profiles (LCP), install the free [Adobe DNG Converter](https://helpx.adobe.com/camera-raw/desktop/dng-and-file-formats/adobe-dng-converter.html). It puts the profiles in `/Library/Application Support/Adobe/CameraRaw/LensProfiles`, the folder RawNoir reads. If Lightroom Classic or Adobe Camera Raw is already installed, the profiles are already there.
+
+This is not required: without these profiles, RawNoir uses the correction data recorded by the camera, Apple's RAW engine or the Lensfun database.
 
 ### Features
 
@@ -82,7 +87,6 @@ RawNoir est un développeur de fichiers RAW pensé pour la photographie en noir 
 
 - **Gratuite, complète et sans filigrane** jusqu'au **12 juin 2027**.
 - Après cette date, l'export et l'impression sont désactivés. Vos réglages (fichiers `.RAWN`) sont conservés et resteront lisibles dans la version suivante.
-- Si une version payante voit le jour, les testeurs ayant envoyé un retour utile recevront [OFFRE À PRÉCISER].
 
 ### Configuration requise
 
@@ -110,6 +114,12 @@ Chaque version indique l'empreinte SHA-256 du `.dmg`, pour vérifier le téléch
 shasum -a 256 ~/Downloads/RawNoir-*.dmg
 ```
 
+### Facultatif : profils d'objectif Adobe
+
+Pour profiter des profils de correction d'objectif Adobe (LCP), installez gratuitement [Adobe DNG Converter](https://helpx.adobe.com/camera-raw/desktop/dng-and-file-formats/adobe-dng-converter.html). Il place les profils dans `/Library/Application Support/Adobe/CameraRaw/LensProfiles`, le dossier lu par RawNoir. Si Lightroom Classic ou Adobe Camera Raw est déjà installé, les profils sont déjà présents.
+
+Ce n'est pas indispensable : sans ces profils, RawNoir utilise les données de correction enregistrées par le boîtier, le moteur RAW d'Apple ou la base Lensfun.
+
 ### Fonctions
 
 - Plusieurs méthodes de dématriçage, capteurs Bayer et X-Trans, suppression de la trame du capteur
@@ -133,6 +143,6 @@ Ce dépôt héberge **uniquement le site et les téléchargements de la bêta**.
 
 ## Credits / Crédits
 
-RawNoir uses [LibRaw](https://www.libraw.org) (CDDL 1.0, source code available at libraw.org) and [SAM 2](https://github.com/facebookresearch/sam2) (Apache 2.0). Lens profiles come from [Lensfun](https://lensfun.github.io) (CC BY-SA 3.0). Nik Collection is a trademark of its respective owners and is not included. Camera brand names are used only to indicate file format compatibility.
+RawNoir uses [LibRaw](https://www.libraw.org) (CDDL 1.0, source code available at libraw.org) and [SAM 2](https://github.com/facebookresearch/sam2) (Apache 2.0). Lens profiles come from [Lensfun](https://lensfun.github.io) (CC BY-SA 3.0). Adobe, Adobe DNG Converter, Lightroom and Camera Raw are trademarks of Adobe. Nik Collection is a trademark of its respective owners and is not included. Camera brand names are used only to indicate file format compatibility.
 
 © 2026 RawNoir

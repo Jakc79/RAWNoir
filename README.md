@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://jakc79.github.io/rawnoir/">Website / Site</a> ·
-  <a href="https://github.com/JakC79/rawnoir/releases/latest">Download / Télécharger</a> ·
-  <a href="https://github.com/JakC79/rawnoir/issues">Feedback / Retours</a>
+  <a href="https://jakc79.github.io/RAWNoir/">Website / Site</a> ·
+  <a href="https://github.com/Jakc79/RAWNoir/releases/latest">Download / Télécharger</a> ·
+  <a href="https://github.com/Jakc79/RAWNoir/issues">Feedback / Retours</a>
 </p>
 
 ---
@@ -23,7 +23,7 @@ RawNoir is a RAW developer for black-and-white photography. Open your RAW files,
 
 ### Public beta
 
-- **Free, complete and watermark-free** until **June 30, 2027**.
+- **Free, complete and watermark-free** until **June 12, 2027**.
 - After that date, export and printing are disabled. Your adjustments (`.RAWN` files) are kept and will open in the next version.
 - If a paid version is released, testers who sent useful feedback will receive [OFFER TO BE DEFINED].
 
@@ -66,7 +66,7 @@ shasum -a 256 ~/Downloads/RawNoir-*.dmg
 
 ### Feedback
 
-Please open an [issue](https://github.com/JakC79/rawnoir/issues). Tell me your camera model, your Mac and macOS version, and what happened. Example files help a lot.
+Please open an [issue](https://github.com/Jakc79/RAWNoir/issues). Tell me your camera model, your Mac and macOS version, and what happened. Example files help a lot.
 
 ### About this repository
 
@@ -80,7 +80,7 @@ RawNoir est un développeur de fichiers RAW pensé pour la photographie en noir 
 
 ### Bêta publique
 
-- **Gratuite, complète et sans filigrane** jusqu'au **30 juin 2027**.
+- **Gratuite, complète et sans filigrane** jusqu'au **12 juin 2027**.
 - Après cette date, l'export et l'impression sont désactivés. Vos réglages (fichiers `.RAWN`) sont conservés et resteront lisibles dans la version suivante.
 - Si une version payante voit le jour, les testeurs ayant envoyé un retour utile recevront [OFFRE À PRÉCISER].
 
@@ -123,7 +123,7 @@ shasum -a 256 ~/Downloads/RawNoir-*.dmg
 
 ### Retours
 
-Ouvrez une [issue](https://github.com/JakC79/rawnoir/issues) en indiquant votre boîtier, votre Mac, votre version de macOS et ce qui s'est passé. Un fichier d'exemple aide beaucoup.
+Ouvrez une [issue](https://github.com/Jakc79/RAWNoir/issues) en indiquant votre boîtier, votre Mac, votre version de macOS et ce qui s'est passé. Un fichier d'exemple aide beaucoup.
 
 ### À propos de ce dépôt
 

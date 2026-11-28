@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://jakc79.github.io/RAWNoir/">Website / Site</a> ·
-  <a href="https://github.com/Jakc79/RAWNoir/releases/latest">Download / Télécharger</a> ·
+  <a href="https://github.com/Jakc79/RAWNoir/releases/download/V1.0-beta1a/RawNoir-1.0-beta1.dmg">Download / Télécharger</a> ·
   <a href="https://github.com/Jakc79/RAWNoir/issues">Feedback / Retours</a>
 </p>
 

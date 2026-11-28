@@ -1,0 +1,138 @@
+<p align="center">
+  <img src="images/icon.png" alt="RawNoir" width="128" height="128">
+</p>
+
+<h1 align="center">RawNoir</h1>
+
+<p align="center">
+  <strong>RAW development built for black &amp; white photography on Mac.</strong><br>
+  <em>Le développement RAW pensé pour le noir et blanc, sur Mac.</em>
+</p>
+
+<p align="center">
+  <a href="https://jakc79.github.io/rawnoir/">Website / Site</a> ·
+  <a href="https://github.com/JakC79/rawnoir/releases/latest">Download / Télécharger</a> ·
+  <a href="https://github.com/JakC79/rawnoir/issues">Feedback / Retours</a>
+</p>
+
+---
+
+## English
+
+RawNoir is a RAW developer for black-and-white photography. Open your RAW files, adjust them step by step, and export an uncompromising 16-bit TIFF. Editing is non-destructive and fully local, with Metal acceleration.
+
+### Public beta
+
+- **Free, complete and watermark-free** until **June 30, 2027**.
+- After that date, export and printing are disabled. Your adjustments (`.RAWN` files) are kept and will open in the next version.
+- If a paid version is released, testers who sent useful feedback will receive [OFFER TO BE DEFINED].
+
+### Requirements
+
+- Mac with Apple silicon (M1 or later)
+- macOS 15.6 or later
+
+### Installation
+
+The beta is **not notarized** by Apple, because that requires a paid developer account. macOS shows a warning on first launch:
+
+1. Open the `.dmg` and drag RawNoir into **Applications**.
+2. Launch RawNoir, then click **Done** in the warning.
+3. Open **System Settings ▸ Privacy & Security** and click **Open Anyway** next to RawNoir.
+4. Confirm with your password.
+
+Terminal alternative:
+
+```sh
+xattr -dr com.apple.quarantine /Applications/RawNoir.app
+```
+
+Each release lists the SHA-256 checksum of the `.dmg`, so you can check your download:
+
+```sh
+shasum -a 256 ~/Downloads/RawNoir-*.dmg
+```
+
+### Features
+
+- Several demosaicing methods, Bayer and X-Trans sensors, sensor pattern removal
+- Noir-Σ noise reduction applied to the sensor data
+- B&W filters and mixer, tone curve, automatic adjustment
+- Local corrections with one-click subject, background, people or object selection
+- Optical sharpening (deconvolution), lens correction (camera data, Lensfun, LCP profiles)
+- 16-bit TIFF export (grayscale or RGB), JPEG, printing, hand-off to the Nik Collection
+- Common RAW formats: Olympus / OM System, Canon, Nikon, Sony, Fujifilm, Panasonic, Leica, Pentax, DNG…
+- Interface in English, French, Spanish and German
+
+### Feedback
+
+Please open an [issue](https://github.com/JakC79/rawnoir/issues). Tell me your camera model, your Mac and macOS version, and what happened. Example files help a lot.
+
+### About this repository
+
+This repository hosts the **website and the beta downloads only**. RawNoir's source code is not public.
+
+---
+
+## Français
+
+RawNoir est un développeur de fichiers RAW pensé pour la photographie en noir et blanc. Ouvrez vos fichiers RAW, réglez-les pas à pas, puis exportez un TIFF 16 bits sans compromis. Le développement est non destructif et entièrement local, avec accélération Metal.
+
+### Bêta publique
+
+- **Gratuite, complète et sans filigrane** jusqu'au **30 juin 2027**.
+- Après cette date, l'export et l'impression sont désactivés. Vos réglages (fichiers `.RAWN`) sont conservés et resteront lisibles dans la version suivante.
+- Si une version payante voit le jour, les testeurs ayant envoyé un retour utile recevront [OFFRE À PRÉCISER].
+
+### Configuration requise
+
+- Mac avec puce Apple (M1 ou plus récent)
+- macOS 15.6 ou plus récent
+
+### Installation
+
+La bêta n'est **pas notarisée** par Apple, car la notarisation demande un compte développeur payant. macOS affiche donc une alerte au premier lancement :
+
+1. Ouvrez le `.dmg` et glissez RawNoir dans **Applications**.
+2. Lancez RawNoir, puis cliquez sur **Terminé** dans l'alerte.
+3. Ouvrez **Réglages Système ▸ Confidentialité et sécurité** et cliquez sur **Ouvrir quand même** en face de RawNoir.
+4. Confirmez avec votre mot de passe.
+
+Alternative avec le Terminal :
+
+```sh
+xattr -dr com.apple.quarantine /Applications/RawNoir.app
+```
+
+Chaque version indique l'empreinte SHA-256 du `.dmg`, pour vérifier le téléchargement :
+
+```sh
+shasum -a 256 ~/Downloads/RawNoir-*.dmg
+```
+
+### Fonctions
+
+- Plusieurs méthodes de dématriçage, capteurs Bayer et X-Trans, suppression de la trame du capteur
+- Réduction du bruit Noir-Σ appliquée aux données du capteur
+- Filtres et mélangeur N&B, courbe de tonalité, réglage automatique
+- Corrections locales avec sélection du sujet, de l'arrière-plan, des personnes ou d'un objet d'un simple clic
+- Netteté optique (déconvolution), correction d'objectif (données du boîtier, Lensfun, profils LCP)
+- Export TIFF 16 bits (niveaux de gris ou RGB), JPEG, impression, passage vers la Nik Collection
+- Formats RAW courants : Olympus / OM System, Canon, Nikon, Sony, Fujifilm, Panasonic, Leica, Pentax, DNG…
+- Interface en français, anglais, espagnol et allemand
+
+### Retours
+
+Ouvrez une [issue](https://github.com/JakC79/rawnoir/issues) en indiquant votre boîtier, votre Mac, votre version de macOS et ce qui s'est passé. Un fichier d'exemple aide beaucoup.
+
+### À propos de ce dépôt
+
+Ce dépôt héberge **uniquement le site et les téléchargements de la bêta**. Le code source de RawNoir n'est pas public.
+
+---
+
+## Credits / Crédits
+
+RawNoir uses [LibRaw](https://www.libraw.org) (CDDL 1.0, source code available at libraw.org) and [SAM 2](https://github.com/facebookresearch/sam2) (Apache 2.0). Lens profiles come from [Lensfun](https://lensfun.github.io) (CC BY-SA 3.0). Nik Collection is a trademark of its respective owners and is not included. Camera brand names are used only to indicate file format compatibility.
+
+© 2026 RawNoir

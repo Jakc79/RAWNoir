@@ -48,7 +48,7 @@
       <span lang="en">Open your RAW files, adjust them step by step, export an uncompromising 16-bit TIFF. Non-destructive, Metal-accelerated, fully local.</span>
     </p>
     <!-- Lien vers la dernière version publiée dans GitHub Releases. -->
-    <a class="button" href="https://github.com/Jakc79/RAWNoir/releases/download/V1.0-beta2/RawNoir-1.0-beta2.dmg">
+    <a class="button" href="https://github.com/Jakc79/RAWNoir/releases/download/v1.0-beta1/RawNoir-1.0-beta1.dmg">
       <span lang="fr">Télécharger la bêta gratuite</span>
       <span lang="en">Download the free beta</span>
     </a>
@@ -73,9 +73,9 @@
         <p lang="en">Several demosaicing methods, Bayer and X-Trans sensors, sensor pattern removal, highlight reconstruction.</p>
       </article>
       <article class="card">
-        <h3><span lang="fr">Réduction du bruit Noir-Σ</span><span lang="en">Noir-Σ noise reduction</span></h3>
-        <p lang="fr">Appliquée directement sur les données du capteur, pour un grain propre même en haute sensibilité.</p>
-        <p lang="en">Applied directly to the sensor data, for clean grain even at high ISO.</p>
+        <h3><span lang="fr">Réduction du bruit : Noir-Σ et IA</span><span lang="en">Noise reduction: Noir-Σ and AI</span></h3>
+        <p lang="fr">Noir-Σ agit directement sur les données du capteur. En plus, un modèle d'intelligence artificielle (RawNIND) débruite la mosaïque du capteur, sur le GPU et hors ligne ; un curseur dose le mélange avec Noir-Σ. Capteurs Bayer.</p>
+        <p lang="en">Noir-Σ works directly on the sensor data. On top of it, an artificial intelligence model (RawNIND) denoises the sensor mosaic, on the GPU and offline; a slider sets the blend with Noir-Σ. Bayer sensors.</p>
       </article>
       <article class="card">
         <h3><span lang="fr">Filtres et mélangeur N&amp;B</span><span lang="en">B&amp;W filters and mixer</span></h3>
@@ -84,8 +84,8 @@
       </article>
       <article class="card">
         <h3><span lang="fr">Corrections locales</span><span lang="en">Local corrections</span></h3>
-        <p lang="fr">Masques linéaires et elliptiques, sélection du sujet, de l'arrière-plan, des personnes ou d'un objet d'un simple clic.</p>
-        <p lang="en">Linear and elliptical masks, one-click selection of the subject, background, people or any object.</p>
+        <p lang="fr">Masques linéaires et elliptiques, sélection du sujet, de l'arrière-plan, des personnes ou d'un objet d'un simple clic, avec le modèle SAM 2 Large inclus.</p>
+        <p lang="en">Linear and elliptical masks, one-click selection of the subject, background, people or any object, with the SAM 2 Large model included.</p>
       </article>
       <article class="card">
         <h3><span lang="fr">Netteté optique</span><span lang="en">Optical sharpening</span></h3>
@@ -93,9 +93,9 @@
         <p lang="en">Deconvolution, micro-contrast, structure and ClearView. Lens correction: camera data, Lensfun, LCP profiles.</p>
       </article>
       <article class="card">
-        <h3><span lang="fr">Export sans perte</span><span lang="en">Lossless export</span></h3>
-        <p lang="fr">TIFF 16 bits en niveaux de gris ou RGB, EXIF et GPS conservés, JPEG, impression, passage vers la Nik Collection.</p>
-        <p lang="en">16-bit TIFF in grayscale or RGB, EXIF and GPS preserved, JPEG, printing, hand-off to the Nik Collection.</p>
+        <h3><span lang="fr">Export : de l'archive au web</span><span lang="en">Export: from archive to web</span></h3>
+        <p lang="fr">TIFF 16 bits en niveaux de gris ou RGB, PNG 16 bits, HEIC 10 bits, JPEG 2000 et JPEG, avec EXIF et GPS conservés. Impression et passage vers la Nik Collection.</p>
+        <p lang="en">16-bit TIFF in grayscale or RGB, 16-bit PNG, 10-bit HEIC, JPEG 2000 and JPEG, with EXIF and GPS preserved. Printing and hand-off to the Nik Collection.</p>
       </article>
     </div>
     <p class="note">
@@ -117,6 +117,7 @@
     <ul class="list">
       <li><span lang="fr">Mac avec puce Apple (M1 ou plus récent), macOS 15.6 ou plus récent</span><span lang="en">Mac with Apple silicon (M1 or later), macOS 15.6 or later</span></li>
       <li><span lang="fr">Formats RAW : Olympus / OM System (ORF), Canon, Nikon, Sony, Fujifilm, Panasonic, Leica, Pentax, DNG et bien d'autres</span><span lang="en">RAW formats: Olympus / OM System (ORF), Canon, Nikon, Sony, Fujifilm, Panasonic, Leica, Pentax, DNG and many more</span></li>
+      <li><span lang="fr">Téléchargement d'environ 500 Mo : le modèle de sélection d'objets SAM 2 Large est inclus, et tout fonctionne hors ligne sur votre Mac</span><span lang="en">Download of about 500 MB: the SAM 2 Large object selection model is included, and everything runs offline on your Mac</span></li>
       <li><span lang="fr">Interface en français, anglais, espagnol et allemand</span><span lang="en">Interface in English, French, Spanish and German</span></li>
     </ul>
   </section>
@@ -146,7 +147,7 @@
     </a>
     <p class="fine">
       <span lang="fr">Empreinte SHA-256 du fichier :</span><span lang="en">File SHA-256 checksum:</span>
-      <code class="hash">[SHA-256 À COMPLÉTER]</code>
+      <code class="hash">c4775c63bb6dd0c6a059284704dda982508d20b9e8cf18e3f0b5349964f7de89</code>
     </p>
   </section>
 
@@ -180,8 +181,8 @@
     <p lang="fr">Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
     <p lang="en">Host: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.</p>
     <p class="fine">
-      <span lang="fr">RawNoir utilise LibRaw (CDDL 1.0) et SAM 2 (Apache 2.0). Adobe, Adobe DNG Converter, Lightroom et Camera Raw sont des marques d'Adobe. La Nik Collection est une marque de ses propriétaires et n'est pas incluse. Les marques d'appareils photo ne sont citées que pour indiquer la compatibilité des formats.</span>
-      <span lang="en">RawNoir uses LibRaw (CDDL 1.0) and SAM 2 (Apache 2.0). Adobe, Adobe DNG Converter, Lightroom and Camera Raw are trademarks of Adobe. Nik Collection is a trademark of its respective owners and is not included. Camera brand names are used only to indicate format compatibility.</span>
+      <span lang="fr">RawNoir utilise LibRaw (CDDL 1.0), SAM 2 (Apache 2.0) et les poids du modèle RawNIND de B. Brummer et C. De Vleeschouwer, UCLouvain (CC BY 4.0, convertis en Core ML). Adobe, Adobe DNG Converter, Lightroom et Camera Raw sont des marques d'Adobe. La Nik Collection est une marque de ses propriétaires et n'est pas incluse. Les marques d'appareils photo ne sont citées que pour indiquer la compatibilité des formats.</span>
+      <span lang="en">RawNoir uses LibRaw (CDDL 1.0), SAM 2 (Apache 2.0) and the RawNIND model weights by B. Brummer and C. De Vleeschouwer, UCLouvain (CC BY 4.0, converted to Core ML). Adobe, Adobe DNG Converter, Lightroom and Camera Raw are trademarks of Adobe. Nik Collection is a trademark of its respective owners and is not included. Camera brand names are used only to indicate format compatibility.</span>
     </p>
   </section>
   <p class="fine">© 2026 RawNoir</p>

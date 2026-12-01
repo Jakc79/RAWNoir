@@ -27,6 +27,7 @@
     <a href="#features"><span lang="fr">Fonctions</span><span lang="en">Features</span></a>
     <a href="#install"><span lang="fr">Installation</span><span lang="en">Install</span></a>
     <a href="#beta"><span lang="fr">Bêta</span><span lang="en">Beta</span></a>
+    <a href="#privacy"><span lang="fr">Sécurité</span><span lang="en">Security</span></a>
     <button class="lang-switch" type="button" onclick="switchLang()" aria-label="Changer de langue / Switch language">
       <span lang="fr">EN</span><span lang="en">FR</span>
     </button>
@@ -48,13 +49,17 @@
       <span lang="en">Open your RAW files, adjust them step by step, export an uncompromising 16-bit TIFF. Non-destructive, Metal-accelerated, fully local.</span>
     </p>
     <!-- Lien vers la dernière version publiée dans GitHub Releases. -->
-    <a class="button" href="https://github.com/Jakc79/RAWNoir/releases/download/V1.0-beta3/RawNoir-1.0-beta3.dmg">
+    <a class="button" href="https://github.com/Jakc79/RAWNoir/releases/download/v1.0-beta4/RawNoir-1.0-beta4.dmg">
       <span lang="fr">Télécharger la bêta gratuite</span>
       <span lang="en">Download the free beta</span>
     </a>
     <p class="fine">
-      <span lang="fr">Mac Apple silicon · macOS 15.6 ou plus récent · valable jusqu'au 12 juin 2027</span>
-      <span lang="en">Apple silicon Mac · macOS 15.6 or later · valid until June 12, 2027</span>
+      <span lang="fr">Version 1.0 bêta 4 · Mac Apple silicon · macOS 15.6 ou plus récent · valable jusqu'au 12 juin 2027</span>
+      <span lang="en">Version 1.0 beta 4 · Apple silicon Mac · macOS 15.6 or later · valid until June 12, 2027</span>
+    </p>
+    <p class="fine">
+      <a href="https://github.com/Jakc79/RAWNoir/releases/tag/v1.0-beta4"><span lang="fr">Notes de version</span><span lang="en">Release notes</span></a> ·
+      <a href="#privacy"><span lang="fr">App sandboxée : ce qu'elle peut faire</span><span lang="en">Sandboxed app: what it can do</span></a>
     </p>
   </section>
 
@@ -69,8 +74,8 @@
     <div class="grid">
       <article class="card">
         <h3><span lang="fr">Un moteur pour le noir et blanc</span><span lang="en">An engine for black and white</span></h3>
-        <p lang="fr">Plusieurs méthodes de dématriçage, capteurs Bayer et X-Trans, suppression de la trame du capteur, reconstruction des hautes lumières.</p>
-        <p lang="en">Several demosaicing methods, Bayer and X-Trans sensors, sensor pattern removal, highlight reconstruction.</p>
+        <p lang="fr">Dématriçage Noir-Σ conçu pour la luminance plutôt que pour la couleur, capteurs Bayer et X-Trans, suppression du motif de la mosaïque, reconstruction des hautes lumières.</p>
+        <p lang="en">Noir-Σ demosaicing designed for luminance rather than colour, Bayer and X-Trans sensors, mosaic pattern removal, highlight reconstruction.</p>
       </article>
       <article class="card">
         <h3><span lang="fr">Réduction du bruit : Noir-Σ et IA</span><span lang="en">Noise reduction: Noir-Σ and AI</span></h3>
@@ -125,14 +130,18 @@
   <!-- Installation -->
   <section id="install" class="section narrow">
     <h2><span lang="fr">Installation</span><span lang="en">Installation</span></h2>
-    <p lang="fr">La bêta n'est pas notarisée par Apple : la notarisation demande un compte développeur payant, que je prendrai si l'app est commercialisée. Au premier lancement, macOS affiche donc une alerte. C'est normal, voici comment l'ouvrir :</p>
-    <p lang="en">The beta is not notarized by Apple: notarization requires a paid developer account, which I will get if the app goes commercial. macOS therefore shows a warning on first launch. This is expected; here is how to open it:</p>
+    <p lang="fr">La bêta n'est pas notarisée par Apple : la notarisation demande un compte développeur payant, que je prendrai si l'app est commercialisée. Au premier lancement, macOS affiche donc une alerte. C'est normal, voici comment l'ouvrir. Ce que l'app a le droit de faire est détaillé dans la section <a href="#privacy">Sécurité</a>.</p>
+    <p lang="en">The beta is not notarized by Apple: notarization requires a paid developer account, which I will get if the app goes commercial. macOS therefore shows a warning on first launch. This is expected; here is how to open it. What the app is allowed to do is detailed in the <a href="#privacy">Security</a> section.</p>
     <ol class="steps">
       <li><span lang="fr">Ouvrez le fichier <code>.dmg</code> et glissez RawNoir dans le dossier Applications.</span><span lang="en">Open the <code>.dmg</code> and drag RawNoir into the Applications folder.</span></li>
       <li><span lang="fr">Lancez RawNoir. macOS indique qu'il n'a pas pu vérifier l'app : cliquez sur « Terminé ».</span><span lang="en">Launch RawNoir. macOS says it could not verify the app: click “Done”.</span></li>
       <li><span lang="fr">Ouvrez Réglages Système ▸ Confidentialité et sécurité, descendez jusqu'à RawNoir et cliquez sur « Ouvrir quand même ».</span><span lang="en">Open System Settings ▸ Privacy &amp; Security, scroll down to RawNoir and click “Open Anyway”.</span></li>
       <li><span lang="fr">Confirmez avec votre mot de passe. Les lancements suivants se font normalement.</span><span lang="en">Confirm with your password. Later launches work normally.</span></li>
     </ol>
+    <p class="fine">
+      <span lang="fr">Empreinte SHA-256 de <code>RawNoir-1.0-beta4.dmg</code> :</span><span lang="en">SHA-256 checksum of <code>RawNoir-1.0-beta4.dmg</code>:</span>
+      <code class="hash">13d08455a10c1b950c8333ca7e35045d561f8a4318b39e03706bbd93cc026228</code>
+    </p>
     <details>
       <summary><span lang="fr">Alternative avec le Terminal</span><span lang="en">Terminal alternative</span></summary>
       <pre><code>xattr -dr com.apple.quarantine /Applications/RawNoir.app</code></pre>
@@ -145,10 +154,6 @@
     <a class="button secondary" href="https://helpx.adobe.com/camera-raw/desktop/dng-and-file-formats/adobe-dng-converter.html">
       <span lang="fr">Télécharger Adobe DNG Converter</span><span lang="en">Download Adobe DNG Converter</span>
     </a>
-    <p class="fine">
-      <span lang="fr">Empreinte SHA-256 du fichier :</span><span lang="en">File SHA-256 checksum:</span>
-      <code class="hash">c4775c63bb6dd0c6a059284704dda982508d20b9e8cf18e3f0b5349964f7de89</code>
-    </p>
   </section>
 
   <!-- Bêta -->
@@ -156,6 +161,8 @@
     <h2><span lang="fr">La bêta</span><span lang="en">The beta</span></h2>
     <p lang="fr">La bêta est <strong>gratuite, complète et sans filigrane</strong> jusqu'au <strong>12 juin 2027</strong>. Ensuite, l'export et l'impression sont désactivés, mais vos réglages sont conservés et resteront lisibles dans la version suivante.</p>
     <p lang="en">The beta is <strong>free, complete and watermark-free</strong> until <strong>June 12, 2027</strong>. After that, export and printing are disabled, but your adjustments are kept and will open in the next version.</p>
+    <p lang="fr">Version actuelle : <strong>1.0 bêta 4</strong>, la première à tourner dans le bac à sable de macOS. Les préférences et préréglages des bêtas précédentes sont repris automatiquement. <a href="https://github.com/Jakc79/RAWNoir/releases/tag/v1.0-beta4">Notes de version</a>.</p>
+    <p lang="en">Current version: <strong>1.0 beta 4</strong>, the first to run in the macOS sandbox. Preferences and presets from earlier betas carry over automatically. <a href="https://github.com/Jakc79/RAWNoir/releases/tag/v1.0-beta4">Release notes</a>.</p>
     <h3><span lang="fr">Vos retours</span><span lang="en">Your feedback</span></h3>
     <p lang="fr">Boîtiers testés, performances, bugs de rendu, idées : tout m'intéresse.</p>
     <p lang="en">Cameras tested, performance, rendering bugs, ideas: everything helps.</p>
@@ -164,11 +171,23 @@
     </a>
   </section>
 
-  <!-- Confidentialité -->
+  <!-- Sécurité et confidentialité -->
   <section id="privacy" class="section narrow">
-    <h2><span lang="fr">Confidentialité</span><span lang="en">Privacy</span></h2>
-    <p lang="fr">RawNoir traite vos photos localement sur votre Mac. Aucune donnée personnelle n'est collectée. Seule la base de profils d'objectifs Lensfun est téléchargée, à votre demande. Ce site ne dépose aucun cookie.</p>
-    <p lang="en">RawNoir processes your photos locally on your Mac. No personal data is collected. Only the Lensfun lens profile database is downloaded, on request. This site sets no cookies.</p>
+    <h2><span lang="fr">Sécurité et confidentialité</span><span lang="en">Security and privacy</span></h2>
+    <p lang="fr">RawNoir n'est pas open source et la bêta n'est pas notarisée : vous n'avez donc pas à me croire sur parole. Depuis la bêta 4, l'app tourne dans le <strong>bac à sable de macOS</strong> (App Sandbox), et c'est macOS, pas RawNoir, qui fixe ce qu'elle a le droit de faire :</p>
+    <p lang="en">RawNoir is not open source and the beta is not notarized, so you should not have to take my word for it. Since beta 4, the app runs in the <strong>macOS App Sandbox</strong>, and it is macOS, not RawNoir, that decides what it may do:</p>
+    <ul class="list">
+      <li><span lang="fr">elle ne lit et n'écrit que les fichiers et dossiers que vous ouvrez vous-même, ainsi que vos dossiers Images et Téléchargements ;</span><span lang="en">it only reads and writes the files and folders you open yourself, plus your Pictures and Downloads folders;</span></li>
+      <li><span lang="fr">elle n'a accès ni à la caméra, ni au micro, ni aux contacts, aux calendriers ou à la localisation ;</span><span lang="en">it has no access to the camera, microphone, contacts, calendars or location;</span></li>
+      <li><span lang="fr">elle n'accepte aucune connexion entrante. Sa seule connexion sortante télécharge, à votre demande, la base d'objectifs Lensfun depuis GitHub ;</span><span lang="en">it accepts no incoming connections. Its only outgoing connection downloads the Lensfun lens database from GitHub, on request;</span></li>
+      <li><span lang="fr">aucune télémétrie, aucun compte, aucune donnée personnelle collectée. Les modèles d'IA (SAM 2, RawNIND) sont inclus dans l'app et fonctionnent hors ligne.</span><span lang="en">no telemetry, no account, no personal data collected. The AI models (SAM 2, RawNIND) ship inside the app and run offline.</span></li>
+    </ul>
+    <p lang="fr">Vérifiez-le vous-même dans le Terminal : la première commande affiche les droits accordés à l'app par macOS, la seconde l'empreinte du <code>.dmg</code>, à comparer avec celle publiée plus haut.</p>
+    <p lang="en">Check it yourself in Terminal: the first command lists the rights macOS grants the app, the second prints the <code>.dmg</code> checksum, to compare with the one published above.</p>
+    <pre><code>codesign -d --entitlements - /Applications/RawNoir.app
+shasum -a 256 ~/Downloads/RawNoir-*.dmg</code></pre>
+    <p lang="fr">La bêta est signée « ad hoc » : macOS garantit que l'app n'a pas été modifiée depuis sa compilation, mais pas qui l'a produite ; c'est ce que la notarisation ajoutera. Ce site ne dépose aucun cookie.</p>
+    <p lang="en">The beta is signed “ad hoc”: macOS guarantees the app has not been altered since it was built, but not who built it; that is what notarization will add. This site sets no cookies.</p>
   </section>
 
 </main>

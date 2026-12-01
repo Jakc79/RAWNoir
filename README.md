@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://jakc79.github.io/RAWNoir/">Website / Site</a> ·
-  <a href="https://github.com/Jakc79/RAWNoir/releases/download/V1.0-beta3/RawNoir-1.0-beta3.dmg">Download / Télécharger</a> ·
+  <a href="https://github.com/Jakc79/RAWNoir/releases/download/V1.0-beta4/RawNoir-1.0-beta4.dmg">Download / Télécharger</a> ·
   <a href="https://github.com/Jakc79/RAWNoir/issues">Feedback / Retours</a>
 </p>
 
@@ -30,6 +30,7 @@ RawNoir is a RAW developer for black-and-white photography. Open your RAW files,
 
 - Mac with Apple silicon (M1 or later)
 - macOS 15.6 or later
+- Download of about 500 MB (the SAM 2 Large object selection model is included and runs offline)
 
 ### Installation
 
@@ -63,7 +64,7 @@ This is not required: without these profiles, RawNoir uses the correction data r
 - Several demosaicing methods, Bayer and X-Trans sensors, sensor pattern removal
 - Noir-Σ noise reduction applied to the sensor data
 - B&W filters and mixer, tone curve, automatic adjustment
-- Local corrections with one-click subject, background, people or object selection
+- Local corrections with one-click subject, background, people or object selection (SAM 2 Large model included)
 - Optical sharpening (deconvolution), lens correction (camera data, Lensfun, LCP profiles)
 - 16-bit TIFF export (grayscale or RGB), JPEG, printing, hand-off to the Nik Collection
 - Common RAW formats: Olympus / OM System, Canon, Nikon, Sony, Fujifilm, Panasonic, Leica, Pentax, DNG…
@@ -92,6 +93,7 @@ RawNoir est un développeur de fichiers RAW pensé pour la photographie en noir 
 
 - Mac avec puce Apple (M1 ou plus récent)
 - macOS 15.6 ou plus récent
+- Téléchargement d'environ 500 Mo (le modèle de sélection d'objets SAM 2 Large est inclus et fonctionne hors ligne)
 
 ### Installation
 
@@ -125,7 +127,7 @@ Ce n'est pas indispensable : sans ces profils, RawNoir utilise les données de c
 - Plusieurs méthodes de dématriçage, capteurs Bayer et X-Trans, suppression de la trame du capteur
 - Réduction du bruit Noir-Σ appliquée aux données du capteur
 - Filtres et mélangeur N&B, courbe de tonalité, réglage automatique
-- Corrections locales avec sélection du sujet, de l'arrière-plan, des personnes ou d'un objet d'un simple clic
+- Corrections locales avec sélection du sujet, de l'arrière-plan, des personnes ou d'un objet d'un simple clic (modèle SAM 2 Large inclus)
 - Netteté optique (déconvolution), correction d'objectif (données du boîtier, Lensfun, profils LCP)
 - Export TIFF 16 bits (niveaux de gris ou RGB), JPEG, impression, passage vers la Nik Collection
 - Formats RAW courants : Olympus / OM System, Canon, Nikon, Sony, Fujifilm, Panasonic, Leica, Pentax, DNG…

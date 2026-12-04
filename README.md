@@ -24,8 +24,8 @@ RawNoir is a RAW developer for black-and-white photography. Open your RAW files,
 ### Public beta
 
 - Distributed through **TestFlight**: [join the beta](https://testflight.apple.com/join/cTU3H4Qu).
-- **Free, complete and watermark-free** until **June 12, 2027**.
-- After that date, export and printing are disabled. Your adjustments (`.RAWN` files) are kept and will open in the next version.
+- **Free 30-day trial**, complete and watermark-free. The 30 days run from the moment you start the trial (reinstalling does not reset them), and a reminder appears during the last 5 days.
+- After the trial, RawNoir remains usable and your adjustments (`.RAWN` files) are kept, but exported, printed or Nik-bound images carry a diagonal "RAWNoir" watermark. A one-time purchase of the full version removes it for good.
 
 ### Requirements
 
@@ -78,8 +78,8 @@ RawNoir est un développeur de fichiers RAW pensé pour la photographie en noir 
 ### Bêta publique
 
 - Distribuée par **TestFlight** : [rejoindre la bêta](https://testflight.apple.com/join/cTU3H4Qu).
-- **Gratuite, complète et sans filigrane** jusqu'au **12 juin 2027**.
-- Après cette date, l'export et l'impression sont désactivés. Vos réglages (fichiers `.RAWN`) sont conservés et resteront lisibles dans la version suivante.
+- **Essai gratuit de 30 jours**, complet et sans filigrane. Les 30 jours courent à partir du moment où vous démarrez l'essai (réinstaller ne les remet pas à zéro), et un rappel s'affiche pendant les 5 derniers jours.
+- Après l'essai, RawNoir reste utilisable et vos réglages (fichiers `.RAWN`) sont conservés, mais les images exportées, imprimées ou envoyées vers Nik portent un filigrane « RAWNoir » en diagonale. Un achat unique de la version complète le retire définitivement.
 
 ### Configuration requise
 

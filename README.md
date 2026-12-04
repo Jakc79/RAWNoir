@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://jakc79.github.io/RAWNoir/">Website / Site</a> ·
-  <a href="https://github.com/Jakc79/RAWNoir/releases/download/V1.0-beta4/RawNoir-1.0-beta4.dmg">Download / Télécharger</a> ·
+  <a href="https://testflight.apple.com/join/cTU3H4Qu">Join the beta / Rejoindre la bêta</a> ·
   <a href="https://github.com/Jakc79/RAWNoir/issues">Feedback / Retours</a>
 </p>
 
@@ -23,6 +23,7 @@ RawNoir is a RAW developer for black-and-white photography. Open your RAW files,
 
 ### Public beta
 
+- Distributed through **TestFlight**: [join the beta](https://testflight.apple.com/join/cTU3H4Qu).
 - **Free, complete and watermark-free** until **June 12, 2027**.
 - After that date, export and printing are disabled. Your adjustments (`.RAWN` files) are kept and will open in the next version.
 
@@ -34,24 +35,14 @@ RawNoir is a RAW developer for black-and-white photography. Open your RAW files,
 
 ### Installation
 
-The beta is **not notarized** by Apple, because that requires a paid developer account. macOS shows a warning on first launch:
+The beta is distributed through **TestFlight**, Apple's official app for trying apps before release. There is no `.dmg` file and no security warning to get around.
 
-1. Open the `.dmg` and drag RawNoir into **Applications**.
-2. Launch RawNoir, then click **Done** in the warning.
-3. Open **System Settings ▸ Privacy & Security** and click **Open Anyway** next to RawNoir.
-4. Confirm with your password.
+1. Install **TestFlight** from the Mac App Store.
+2. Open the invitation link: https://testflight.apple.com/join/cTU3H4Qu
+3. In TestFlight, click **Install** next to RawNoir.
+4. Launch RawNoir from TestFlight or from the Applications folder.
 
-Terminal alternative:
-
-```sh
-xattr -dr com.apple.quarantine /Applications/RawNoir.app
-```
-
-Each release lists the SHA-256 checksum of the `.dmg`, so you can check your download:
-
-```sh
-shasum -a 256 ~/Downloads/RawNoir-*.dmg
-```
+TestFlight notifies you of each new beta build: just click **Update**.
 
 ### Optional: Adobe lens profiles
 
@@ -62,7 +53,7 @@ This is not required: without these profiles, RawNoir uses the correction data r
 ### Features
 
 - Several demosaicing methods, Bayer and X-Trans sensors, sensor pattern removal
-- Noir-Σ noise reduction applied to the sensor data
+- Noir-Σ noise reduction applied to the sensor data, plus AI denoising of the sensor mosaic (RawNIND, on the GPU, offline), blended with Noir-Σ by a slider (Bayer sensors)
 - B&W filters and mixer, tone curve, automatic adjustment
 - Local corrections with one-click subject, background, people or object selection (SAM 2 Large model included)
 - Optical sharpening (deconvolution), lens correction (camera data, Lensfun, LCP profiles)
@@ -76,7 +67,7 @@ Please open an [issue](https://github.com/Jakc79/RAWNoir/issues). Tell me your c
 
 ### About this repository
 
-This repository hosts the **website and the beta downloads only**. RawNoir's source code is not public.
+This repository hosts the **website and the beta information only**. RawNoir's source code is not public.
 
 ---
 
@@ -86,6 +77,7 @@ RawNoir est un développeur de fichiers RAW pensé pour la photographie en noir 
 
 ### Bêta publique
 
+- Distribuée par **TestFlight** : [rejoindre la bêta](https://testflight.apple.com/join/cTU3H4Qu).
 - **Gratuite, complète et sans filigrane** jusqu'au **12 juin 2027**.
 - Après cette date, l'export et l'impression sont désactivés. Vos réglages (fichiers `.RAWN`) sont conservés et resteront lisibles dans la version suivante.
 
@@ -97,24 +89,14 @@ RawNoir est un développeur de fichiers RAW pensé pour la photographie en noir 
 
 ### Installation
 
-La bêta n'est **pas notarisée** par Apple, car la notarisation demande un compte développeur payant. macOS affiche donc une alerte au premier lancement :
+La bêta est distribuée par **TestFlight**, l'application officielle d'Apple pour essayer des apps en avant-première. Pas de fichier `.dmg` à ouvrir, et aucun avertissement de sécurité à contourner.
 
-1. Ouvrez le `.dmg` et glissez RawNoir dans **Applications**.
-2. Lancez RawNoir, puis cliquez sur **Terminé** dans l'alerte.
-3. Ouvrez **Réglages Système ▸ Confidentialité et sécurité** et cliquez sur **Ouvrir quand même** en face de RawNoir.
-4. Confirmez avec votre mot de passe.
+1. Installez **TestFlight** depuis le Mac App Store.
+2. Ouvrez le lien d'invitation : https://testflight.apple.com/join/cTU3H4Qu
+3. Dans TestFlight, cliquez sur **Installer** à côté de RawNoir.
+4. Lancez RawNoir depuis TestFlight ou depuis le dossier Applications.
 
-Alternative avec le Terminal :
-
-```sh
-xattr -dr com.apple.quarantine /Applications/RawNoir.app
-```
-
-Chaque version indique l'empreinte SHA-256 du `.dmg`, pour vérifier le téléchargement :
-
-```sh
-shasum -a 256 ~/Downloads/RawNoir-*.dmg
-```
+TestFlight vous prévient à chaque nouvelle version de la bêta : il suffit de cliquer sur **Mettre à jour**.
 
 ### Facultatif : profils d'objectif Adobe
 
@@ -125,7 +107,7 @@ Ce n'est pas indispensable : sans ces profils, RawNoir utilise les données de c
 ### Fonctions
 
 - Plusieurs méthodes de dématriçage, capteurs Bayer et X-Trans, suppression de la trame du capteur
-- Réduction du bruit Noir-Σ appliquée aux données du capteur
+- Réduction du bruit Noir-Σ appliquée aux données du capteur, et débruitage par IA de la mosaïque (RawNIND, sur le GPU, hors ligne), mélangé à Noir-Σ par un curseur (capteurs Bayer)
 - Filtres et mélangeur N&B, courbe de tonalité, réglage automatique
 - Corrections locales avec sélection du sujet, de l'arrière-plan, des personnes ou d'un objet d'un simple clic (modèle SAM 2 Large inclus)
 - Netteté optique (déconvolution), correction d'objectif (données du boîtier, Lensfun, profils LCP)
@@ -139,12 +121,12 @@ Ouvrez une [issue](https://github.com/Jakc79/RAWNoir/issues) en indiquant votre 
 
 ### À propos de ce dépôt
 
-Ce dépôt héberge **uniquement le site et les téléchargements de la bêta**. Le code source de RawNoir n'est pas public.
+Ce dépôt héberge **uniquement le site et les informations sur la bêta**. Le code source de RawNoir n'est pas public.
 
 ---
 
 ## Credits / Crédits
 
-RawNoir uses [LibRaw](https://www.libraw.org) (CDDL 1.0, source code available at libraw.org) and [SAM 2](https://github.com/facebookresearch/sam2) (Apache 2.0). Lens profiles come from [Lensfun](https://lensfun.github.io) (CC BY-SA 3.0). Adobe, Adobe DNG Converter, Lightroom and Camera Raw are trademarks of Adobe. Nik Collection is a trademark of its respective owners and is not included. Camera brand names are used only to indicate file format compatibility.
+RawNoir uses [LibRaw](https://www.libraw.org) (CDDL 1.0, source code available at libraw.org) and [SAM 2](https://github.com/facebookresearch/sam2) (Apache 2.0). Lens profiles come from [Lensfun](https://lensfun.github.io) (CC BY-SA 3.0). The RawNIND model weights are by B. Brummer and C. De Vleeschouwer, UCLouvain (CC BY 4.0, converted to Core ML). Adobe, Adobe DNG Converter, Lightroom and Camera Raw are trademarks of Adobe. Nik Collection is a trademark of its respective owners and is not included. Camera brand names are used only to indicate file format compatibility.
 
 © 2026 RawNoir

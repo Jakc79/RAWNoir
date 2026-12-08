@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RawNoir — Politique de confidentialité / Privacy Policy</title>
+  <meta name="description" content="Politique de confidentialité de RawNoir : aucune donnée personnelle collectée.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Pages légales : quatre langues, une seule affichée à la fois. */
+    [data-l] { display: none; }
+    html[lang="fr"] [data-l="fr"], html[lang="en"] [data-l="en"],
+    html[lang="es"] [data-l="es"], html[lang="de"] [data-l="de"] { display: block; }
+    span[data-l] { }
+    html[lang="fr"] span[data-l="fr"], html[lang="en"] span[data-l="en"],
+    html[lang="es"] span[data-l="es"], html[lang="de"] span[data-l="de"] { display: inline; }
+    .langs { display: flex; gap: 0.4rem; }
+    .langs button { font: inherit; font-size: 0.85rem; color: var(--muted); background: transparent;
+      border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.7rem; cursor: pointer; }
+    .langs button[aria-pressed="true"] { color: var(--text); border-color: var(--muted); }
+    .page { max-width: var(--narrow); margin: 0 auto; padding: 4rem 1.5rem 0; }
+    .page h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin-top: 0; }
+    .page h2 { font-size: 1.3rem; margin: 2rem 0 0.75rem; }
+  </style>
+  <script>
+    // Langue : choix mémorisé, sinon langue du navigateur, sinon français.
+    (function () {
+      var ok = ["fr", "en", "es", "de"];
+      var saved = localStorage.getItem("lang");
+      var lang = saved || (navigator.language || "fr").slice(0, 2);
+      document.documentElement.lang = ok.indexOf(lang) >= 0 ? lang : "en";
+    })();
+  </script>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html"><img src="images/icon.png" alt="" width="32" height="32"> RawNoir</a>
+  <nav>
+    <a href="privacy.html"><span data-l="fr">Confidentialité</span><span data-l="en">Privacy</span><span data-l="es">Privacidad</span><span data-l="de">Datenschutz</span></a>
+    <a href="support.html"><span data-l="fr">Assistance</span><span data-l="en">Support</span><span data-l="es">Soporte</span><span data-l="de">Support</span></a>
+    <div class="langs">
+      <button type="button" data-set="fr">FR</button><button type="button" data-set="en">EN</button><button type="button" data-set="es">ES</button><button type="button" data-set="de">DE</button>
+    </div>
+  </nav>
+</header>
+
+<main class="page">
+<div lang="fr" data-l="fr">
+<h1>Politique de confidentialité</h1>
+<p class="fine">Dernière mise à jour : 26 novembre 2026</p>
+<p class="lead">RawNoir ne collecte aucune donnée personnelle.</p>
+<ul class="list"><li>Vos photos sont traitées localement sur votre Mac. Elles ne sont jamais envoyées sur Internet.</li><li>La sélection automatique d'objets et de sujets utilise des modèles d'apprentissage fournis avec l'application, exécutés sur votre Mac : aucune photo n'est envoyée.</li><li>Les réglages de développement sont enregistrés à côté de vos photos (fichiers .RAWN) et dans les préférences de l'application, sur votre Mac.</li><li>L'application n'utilise aucun outil d'analyse, de statistiques, de publicité ni de suivi.</li><li>Connexion Internet : uniquement lorsque vous demandez de télécharger la base de corrections d'objectifs Lensfun (hébergée sur GitHub). Cette requête ne contient aucune donnée personnelle.</li><li>Achat intégré : le paiement est géré par Apple (App Store). Le développeur ne reçoit ni vos informations de paiement ni votre identité.</li></ul>
+<p>Contact : <a href="mailto:chevrier.johann@gmail.com">chevrier.johann@gmail.com</a></p>
+</div>
+<div lang="en" data-l="en">
+<h1>Privacy Policy</h1>
+<p class="fine">Last updated: November 26, 2026</p>
+<p class="lead">RawNoir does not collect any personal data.</p>
+<ul class="list"><li>Your photos are processed locally on your Mac and are never uploaded.</li><li>Automatic object and subject selection uses machine-learning models bundled with the app and run on your Mac: no photo is sent anywhere.</li><li>Development settings are stored next to your photos (.RAWN files) and in the app's preferences on your Mac.</li><li>The app contains no analytics, advertising or tracking.</li><li>Internet access: only when you choose to download the Lensfun lens correction database (hosted on GitHub). The request contains no personal data.</li><li>In-app purchase: payment is handled by Apple (App Store). The developer receives neither your payment details nor your identity.</li></ul>
+<p>Contact : <a href="mailto:chevrier.johann@gmail.com">chevrier.johann@gmail.com</a></p>
+</div>
+<div lang="es" data-l="es">
+<h1>Política de privacidad</h1>
+<p class="fine">Última actualización: 26 de noviembre de 2026</p>
+<p class="lead">RawNoir no recopila ningún dato personal.</p>
+<ul class="list"><li>Tus fotos se procesan localmente en tu Mac y nunca se envían a Internet.</li><li>La selección automática de objetos y sujetos usa modelos de aprendizaje incluidos en la aplicación y se ejecuta en tu Mac: ninguna foto se envía.</li><li>Los ajustes de revelado se guardan junto a tus fotos (archivos .RAWN) y en las preferencias de la aplicación, en tu Mac.</li><li>La aplicación no incluye análisis, publicidad ni seguimiento.</li><li>Acceso a Internet: solo cuando decides descargar la base de correcciones de objetivos Lensfun (alojada en GitHub). La solicitud no contiene datos personales.</li><li>Compra integrada: el pago lo gestiona Apple (App Store). El desarrollador no recibe tus datos de pago ni tu identidad.</li></ul>
+<p>Contacto : <a href="mailto:chevrier.johann@gmail.com">chevrier.johann@gmail.com</a></p>
+</div>
+<div lang="de" data-l="de">
+<h1>Datenschutzerklärung</h1>
+<p class="fine">Zuletzt aktualisiert: 26. November 2026</p>
+<p class="lead">RawNoir erfasst keine personenbezogenen Daten.</p>
+<ul class="list"><li>Deine Fotos werden lokal auf deinem Mac verarbeitet und nie hochgeladen.</li><li>Die automatische Auswahl von Objekten und Motiven nutzt mit der App gelieferte Machine-Learning-Modelle, die auf deinem Mac laufen: Es wird kein Foto gesendet.</li><li>Entwicklungseinstellungen werden neben deinen Fotos (.RAWN-Dateien) und in den Einstellungen der App auf deinem Mac gespeichert.</li><li>Die App enthält keine Analyse-, Werbe- oder Tracking-Funktionen.</li><li>Internetzugriff: nur wenn du den Download der Lensfun-Objektivdatenbank (gehostet auf GitHub) anforderst. Die Anfrage enthält keine personenbezogenen Daten.</li><li>In-App-Kauf: Die Zahlung wird von Apple (App Store) abgewickelt. Der Entwickler erhält weder deine Zahlungsdaten noch deine Identität.</li></ul>
+<p>Kontakt : <a href="mailto:chevrier.johann@gmail.com">chevrier.johann@gmail.com</a></p>
+</div>
+</main>
+
+<footer class="footer">
+  <p class="fine"><a href="index.html">RawNoir</a> · <a href="privacy.html">Confidentialité / Privacy</a> · <a href="support.html">Assistance / Support</a></p>
+  <p class="fine">© 2026 RawNoir</p>
+</footer>
+
+<script>
+  function setLang(l) {
+    document.documentElement.lang = l;
+    localStorage.setItem("lang", l);
+    document.querySelectorAll(".langs button").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.dataset.set === l ? "true" : "false");
+    });
+  }
+  document.querySelectorAll(".langs button").forEach(function (b) {
+    b.addEventListener("click", function () { setLang(b.dataset.set); });
+  });
+  setLang(document.documentElement.lang);
+</script>
+</body>
+</html>

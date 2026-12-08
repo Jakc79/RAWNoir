@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RawNoir — Assistance / Support</title>
+  <meta name="description" content="Assistance RawNoir : contact, informations utiles pour un signalement et questions fréquentes.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Pages légales : quatre langues, une seule affichée à la fois. */
+    [data-l] { display: none; }
+    html[lang="fr"] [data-l="fr"], html[lang="en"] [data-l="en"],
+    html[lang="es"] [data-l="es"], html[lang="de"] [data-l="de"] { display: block; }
+    span[data-l] { }
+    html[lang="fr"] span[data-l="fr"], html[lang="en"] span[data-l="en"],
+    html[lang="es"] span[data-l="es"], html[lang="de"] span[data-l="de"] { display: inline; }
+    .langs { display: flex; gap: 0.4rem; }
+    .langs button { font: inherit; font-size: 0.85rem; color: var(--muted); background: transparent;
+      border: 1px solid var(--line); border-radius: 999px; padding: 0.2rem 0.7rem; cursor: pointer; }
+    .langs button[aria-pressed="true"] { color: var(--text); border-color: var(--muted); }
+    .page { max-width: var(--narrow); margin: 0 auto; padding: 4rem 1.5rem 0; }
+    .page h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin-top: 0; }
+    .page h2 { font-size: 1.3rem; margin: 2rem 0 0.75rem; }
+  </style>
+  <script>
+    // Langue : choix mémorisé, sinon langue du navigateur, sinon français.
+    (function () {
+      var ok = ["fr", "en", "es", "de"];
+      var saved = localStorage.getItem("lang");
+      var lang = saved || (navigator.language || "fr").slice(0, 2);
+      document.documentElement.lang = ok.indexOf(lang) >= 0 ? lang : "en";
+    })();
+  </script>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html"><img src="images/icon.png" alt="" width="32" height="32"> RawNoir</a>
+  <nav>
+    <a href="privacy.html"><span data-l="fr">Confidentialité</span><span data-l="en">Privacy</span><span data-l="es">Privacidad</span><span data-l="de">Datenschutz</span></a>
+    <a href="support.html"><span data-l="fr">Assistance</span><span data-l="en">Support</span><span data-l="es">Soporte</span><span data-l="de">Support</span></a>
+    <div class="langs">
+      <button type="button" data-set="fr">FR</button><button type="button" data-set="en">EN</button><button type="button" data-set="es">ES</button><button type="button" data-set="de">DE</button>
+    </div>
+  </nav>
+</header>
+
+<main class="page">
+<div lang="fr" data-l="fr">
+<h1>Assistance RawNoir</h1>
+<p class="lead">Une question, un problème, une suggestion ? Voici comment me joindre.</p>
+<h2>Me contacter</h2>
+<p>Par e-mail : <a href="mailto:chevrier.johann@gmail.com">chevrier.johann@gmail.com</a></p>
+<p>Ou ouvrez une demande publique sur <a href="https://github.com/Jakc79/RAWNoir/issues">GitHub Issues</a>.</p>
+<p>Pour m'aider à vous répondre, indiquez :</p>
+<ul class="list"><li>votre boîtier et le format du fichier (ORF, CR3, NEF, ARW, RAF, DNG…) ;</li><li>votre Mac (puce) et votre version de macOS ;</li><li>la version de RawNoir (menu RawNoir ▸ À propos) ;</li><li>ce que vous avez fait et ce qui s'est passé. Un fichier d'exemple aide beaucoup.</li></ul>
+<h2>Questions fréquentes</h2>
+<details><summary>Configuration requise</summary><p>Mac avec puce Apple (M1 ou plus récent) et macOS 15.6 ou plus récent. Le téléchargement fait environ 500 Mo : le modèle de sélection d'objets est inclus et fonctionne hors ligne.</p></details><details><summary>Où sont enregistrés mes réglages ?</summary><p>À côté de vos photos, dans des fichiers annexes .RAWN (et .RAWNC pour les copies). Vos fichiers RAW d'origine ne sont jamais modifiés. Conservez ces fichiers avec vos photos si vous les déplacez.</p></details><details><summary>Comment fonctionne l'essai gratuit ?</summary><p>L'essai de 30 jours est complet et sans filigrane. Ensuite, RawNoir reste utilisable et vos réglages sont conservés, mais les images exportées ou imprimées portent un filigrane. L'achat unique de la version complète le retire. Pour retrouver un achat déjà effectué, utilisez la restauration des achats dans l'application.</p></details><details><summary>Les corrections d'objectif Adobe (LCP) ne sont pas trouvées</summary><p>Installez gratuitement Adobe DNG Converter : il place les profils dans /Library/Application Support/Adobe/CameraRaw/LensProfiles. Sans eux, RawNoir utilise les données du boîtier, le moteur RAW d'Apple ou la base Lensfun.</p></details><details><summary>Mes photos sont-elles envoyées quelque part ?</summary><p>Non. Tout le traitement se fait sur votre Mac. Voir la <a href="privacy.html">politique de confidentialité</a>.</p></details>
+</div>
+<div lang="en" data-l="en">
+<h1>RawNoir Support</h1>
+<p class="lead">A question, a problem, a suggestion? Here is how to reach me.</p>
+<h2>Contact</h2>
+<p>By e-mail: <a href="mailto:chevrier.johann@gmail.com">chevrier.johann@gmail.com</a></p>
+<p>Or open a public request on <a href="https://github.com/Jakc79/RAWNoir/issues">GitHub Issues</a>.</p>
+<p>To help me answer, please include:</p>
+<ul class="list"><li>your camera and the file format (ORF, CR3, NEF, ARW, RAF, DNG…);</li><li>your Mac (chip) and macOS version;</li><li>the RawNoir version (RawNoir ▸ About);</li><li>what you did and what happened. A sample file helps a lot.</li></ul>
+<h2>Frequently asked questions</h2>
+<details><summary>System requirements</summary><p>Mac with Apple silicon (M1 or later) and macOS 15.6 or later. The download is about 500 MB: the object selection model is included and runs offline.</p></details><details><summary>Where are my settings stored?</summary><p>Next to your photos, in sidecar files: .RAWN (and .RAWNC for copies). Your original RAW files are never modified. Keep these files with your photos if you move them.</p></details><details><summary>How does the free trial work?</summary><p>The 30-day trial is complete and watermark-free. Afterwards RawNoir remains usable and your settings are kept, but exported or printed images carry a watermark. A one-time purchase of the full version removes it. To recover a previous purchase, use Restore Purchases in the app.</p></details><details><summary>Adobe lens profiles (LCP) are not found</summary><p>Install the free Adobe DNG Converter: it puts the profiles in /Library/Application Support/Adobe/CameraRaw/LensProfiles. Without them, RawNoir uses the camera's data, Apple's RAW engine or the Lensfun database.</p></details><details><summary>Are my photos sent anywhere?</summary><p>No. All processing happens on your Mac. See the <a href="privacy.html">privacy policy</a>.</p></details>
+</div>
+<div lang="es" data-l="es">
+<h1>Soporte de RawNoir</h1>
+<p class="lead">¿Una pregunta, un problema, una sugerencia? Así puedes contactarme.</p>
+<h2>Contacto</h2>
+<p>Por correo electrónico: <a href="mailto:chevrier.johann@gmail.com">chevrier.johann@gmail.com</a></p>
+<p>O abre una solicitud pública en <a href="https://github.com/Jakc79/RAWNoir/issues">GitHub Issues</a>.</p>
+<p>Para ayudarme a responder, indica:</p>
+<ul class="list"><li>tu cámara y el formato del archivo (ORF, CR3, NEF, ARW, RAF, DNG…);</li><li>tu Mac (chip) y la versión de macOS;</li><li>la versión de RawNoir (RawNoir ▸ Acerca de);</li><li>qué hiciste y qué ocurrió. Un archivo de ejemplo ayuda mucho.</li></ul>
+<h2>Preguntas frecuentes</h2>
+<details><summary>Requisitos del sistema</summary><p>Mac con chip Apple (M1 o posterior) y macOS 15.6 o posterior. La descarga ocupa unos 500 MB: el modelo de selección de objetos está incluido y funciona sin conexión.</p></details><details><summary>¿Dónde se guardan mis ajustes?</summary><p>Junto a tus fotos, en archivos auxiliares .RAWN (y .RAWNC para las copias). Tus archivos RAW originales nunca se modifican. Conserva estos archivos con tus fotos si las mueves.</p></details><details><summary>¿Cómo funciona la prueba gratuita?</summary><p>La prueba de 30 días es completa y sin marca de agua. Después, RawNoir sigue siendo utilizable y tus ajustes se conservan, pero las imágenes exportadas o impresas llevan una marca de agua. La compra única de la versión completa la elimina. Para recuperar una compra anterior, usa «Restaurar compras» en la aplicación.</p></details><details><summary>No se encuentran los perfiles de objetivo de Adobe (LCP)</summary><p>Instala gratis Adobe DNG Converter: coloca los perfiles en /Library/Application Support/Adobe/CameraRaw/LensProfiles. Sin ellos, RawNoir usa los datos de la cámara, el motor RAW de Apple o la base Lensfun.</p></details><details><summary>¿Se envían mis fotos a algún sitio?</summary><p>No. Todo el procesamiento se hace en tu Mac. Consulta la <a href="privacy.html">política de privacidad</a>.</p></details>
+</div>
+<div lang="de" data-l="de">
+<h1>RawNoir Support</h1>
+<p class="lead">Eine Frage, ein Problem, ein Vorschlag? So erreichst du mich.</p>
+<h2>Kontakt</h2>
+<p>Per E-Mail: <a href="mailto:chevrier.johann@gmail.com">chevrier.johann@gmail.com</a></p>
+<p>Oder eröffne eine öffentliche Anfrage über <a href="https://github.com/Jakc79/RAWNoir/issues">GitHub Issues</a>.</p>
+<p>Damit ich besser helfen kann, gib bitte an:</p>
+<ul class="list"><li>deine Kamera und das Dateiformat (ORF, CR3, NEF, ARW, RAF, DNG …);</li><li>deinen Mac (Chip) und die macOS-Version;</li><li>die RawNoir-Version (RawNoir ▸ Über);</li><li>was du getan hast und was passiert ist. Eine Beispieldatei hilft sehr.</li></ul>
+<h2>Häufige Fragen</h2>
+<details><summary>Systemvoraussetzungen</summary><p>Mac mit Apple-Chip (M1 oder neuer) und macOS 15.6 oder neuer. Der Download umfasst etwa 500 MB: Das Modell zur Objektauswahl ist enthalten und läuft offline.</p></details><details><summary>Wo werden meine Einstellungen gespeichert?</summary><p>Neben deinen Fotos in Begleitdateien: .RAWN (und .RAWNC für Kopien). Deine originalen RAW-Dateien werden nie verändert. Bewahre diese Dateien bei deinen Fotos auf, wenn du sie verschiebst.</p></details><details><summary>Wie funktioniert die kostenlose Testphase?</summary><p>Die 30-tägige Testphase ist vollständig und ohne Wasserzeichen. Danach bleibt RawNoir nutzbar und deine Einstellungen bleiben erhalten, exportierte oder gedruckte Bilder tragen jedoch ein Wasserzeichen. Der einmalige Kauf der Vollversion entfernt es. Einen früheren Kauf stellst du in der App über „Käufe wiederherstellen“ wieder her.</p></details><details><summary>Adobe-Objektivprofile (LCP) werden nicht gefunden</summary><p>Installiere den kostenlosen Adobe DNG Converter: Er legt die Profile in /Library/Application Support/Adobe/CameraRaw/LensProfiles ab. Ohne sie nutzt RawNoir die Kameradaten, die RAW-Engine von Apple oder die Lensfun-Datenbank.</p></details><details><summary>Werden meine Fotos irgendwohin gesendet?</summary><p>Nein. Die gesamte Verarbeitung findet auf deinem Mac statt. Siehe die <a href="privacy.html">Datenschutzerklärung</a>.</p></details>
+</div>
+</main>
+
+<footer class="footer">
+  <p class="fine"><a href="index.html">RawNoir</a> · <a href="privacy.html">Confidentialité / Privacy</a> · <a href="support.html">Assistance / Support</a></p>
+  <p class="fine">© 2026 RawNoir</p>
+</footer>
+
+<script>
+  function setLang(l) {
+    document.documentElement.lang = l;
+    localStorage.setItem("lang", l);
+    document.querySelectorAll(".langs button").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.dataset.set === l ? "true" : "false");
+    });
+  }
+  document.querySelectorAll(".langs button").forEach(function (b) {
+    b.addEventListener("click", function () { setLang(b.dataset.set); });
+  });
+  setLang(document.documentElement.lang);
+</script>
+</body>
+</html>
